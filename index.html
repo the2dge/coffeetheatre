@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!--=============== FAVICON ===============-->
+    <link
+      rel="shortcut icon"
+      href="assets/img/favicon.png"
+      type="image/x-icon" />
+
+    <!--=============== REMIXICONS ===============-->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/3.7.0/remixicon.css" />
+
+    <!--=============== CSS ===============-->
+    <link rel="stylesheet" href="assets/css/styles.css" />
+
+    <title>Cafe Theatre  咖啡小劇場 </title>
+  </head>
+  <body>
+    <!--==================== HEADER ====================-->
+    <header class="header" id="header">
+      <nav class="nav container">
+        <a href="#" class="nav__logo"> Cafe Theatre 咖啡小劇場  </a>
+
+        <div class="nav__menu" id="nav-menu">
+          <ul class="nav__list">
+            <li class="nav__item">
+              <a href="#home" class="nav__link active-link">歡迎</a>
+            </li>
+
+            <li class="nav__item">
+              <a href="#new" class="nav__link">劇場推薦</a>
+            </li>
+            <li class="nav__item">
+              <a href="#about" class="nav__link">關於劇場</a>
+            </li>
+            <li class="nav__item">
+              <a href="#favorite" class="nav__link">職人嚴選</a>
+            </li>
+            <li class="nav__item">
+              <a href="#visit" class="nav__link">來店/聯絡</a>
+            </li>
+          </ul>
+
+          <!-- Close Button -->
+          <div class="nav__close" id="nav-close">
+            <i class="ri-close-line"></i>
+          </div>
+
+          <img
+            src="assets/img/coffee-plant.png"
+            alt="image bread"
+            class="nav__img-1" />
+          <img
+            src="assets/img/coffeebean.png"
+            alt="image bread"
+            class="nav__img-2" />
+        </div>
+
+        <!-- Toggle Button -->
+        <div class="nav__toggle" id="nav-toggle">
+          <i class="ri-menu-fill"></i>
+        </div>
+      </nav>
+    </header>
+
+    <!--==================== MAIN ====================-->
+    <main class="main">
+      <!--==================== HOME ====================-->
+      <section class="home" id="home">
+        <img src="assets/img/home-bg.jpg" alt="home image" class="home__bg" />
+        <div class="home__shadow"></div>
+
+        <div class="home__container container grid">
+          <div class="home__data">
+            <h1 class="home__title">
+              優選咖啡豆
+              <br />
+              味蕾的探索
+            </h1>
+
+            <a href="#new" class="button">去尋豆</a>
+
+            <img
+              src="assets/img/coffeebean.png"
+              alt="home image"
+              class="home__bread" />
+          </div>
+
+          <div class="home__image">
+            <img
+              src="assets/img/cafe3007.png"
+              alt="home image"
+              class="home__img" />
+          </div>
+          <footer class="home__footer">
+            <div class="home__location">
+              <i class="ri-map-pin-line"></i>
+              <span
+                >台北市內湖區 <br />
+                文德路22巷9弄66號一樓</span
+              >
+            </div>
+
+            <div class="home__social">
+              <a
+                href="https://www.facebook.com/"
+                target="_blank"
+                class="home__social-link">
+                <i class="ri-facebook-circle-line"></i>
+              </a>
+
+              <a
+                href="https://www.instagram.com/"
+                target="_blank"
+                class="home__social-link">
+                <i class="ri-instagram-line"></i>
+              </a>
+
+              <a
+                href="https://twitter.com/"
+                target="_blank"
+                class="home__social-link">
+                <i class="ri-twitter-x-line"></i>
+              </a>
+            </div>
+          </footer>
+        </div>
+      </section>
+
+      <!--==================== NEWS ====================-->
+      <section class="new section" id="new">
+        <h2 class="section__title">劇場推薦</h2>
+
+        <div class="new__container container grid">
+          <div class="new__content grid">
+            <article class="new__card" data-bread-key="black-rye">
+              <div class="new__data">
+                <h2 class="new__title">葡萄蜜糖</h2>
+                <p class="new__description">
+                  厭氧日曬 盧安達 加特齊柏 淺焙 白葡萄酒、黑醋栗、白桃、蜂蜜。
+                </p>
+              </div>
+
+              <img
+                src="assets/img/popular-1.png"
+                alt="bread image"
+                class="new__img" />
+            </article>
+
+            <article class="new__card" data-bread-key="whole-wheat">
+              <div class="new__data">
+                <h2 class="new__title">相思山莊園</h2>
+                <p class="new__description">
+                  水洗 坦尚尼亞 相思山莊園 單一品種KENT 淺焙 李子、黑醋栗、覆盆子、小紅莓、小番茄。
+                </p>
+              </div>
+
+              <img
+                src="assets/img/popular-2.png"
+                alt="bread image"
+                class="new__img" />
+            </article>
+
+            <article class="new__card" data-bread-key="multigrain">
+              <div class="new__data">
+                <h2 class="new__title">夏奇索</h2>
+                <p class="new__description">
+                  日曬 衣索比亞 古吉 日曬 淺焙 野草莓、水蜜桃、櫻桃、麝香葡萄
+                </p>
+              </div>
+
+              <img
+                src="assets/img/popular-3.png"
+                alt="bread image"
+                class="new__img" />
+            </article>
+          </div>
+
+          <a href="#favorite" class="new__button button">更多</a>
+        </div>
+      </section>
+
+      <!--==================== ABOUT ====================-->
+      <section class="about section" id="about">
+        <div class="about__container container grid">
+          <div class="about__data">
+            <h2 class="section__title">關於 Cafe Theatre 小劇場</h2>
+
+            <p class="about__description">
+              在 Café Theatre，咖啡成為引路者——帶你在放鬆而專注的狀態中，走進內心的小劇場。在這裡，十年的功夫只為杯中那十分鐘的風味呈現，從種子到杯子，每一步都演繹著劇場般的敬與愛。如果咖啡能帶你去更高維度，那麼這裡，就是入口。
+            </p>
+
+            <!-- 改成按鈕來開啟 modal -->
+            <button class="button" id="about-more-btn">了解更多</button>
+
+            <img
+              src="assets/img/coffeebean.png"
+              alt="about image"
+              class="about__bread" />
+          </div>
+
+          <img
+            src="assets/img/cafe_main.avif"
+            alt="bread image"
+            class="about__img" />
+        </div>
+      </section>
+
+      <!--==================== FAVORITES ====================-->
+      <section class="favorite section" id="favorite">
+        <h2 class="section__title">職人嚴選</h2>
+
+        <div class="favorite__container container grid">
+          <article class="favorite__card" data-bread-key="full-bread">
+            <img
+              src="assets/img/popular-1.png"
+              alt="favorite image"
+              class="favorite__img" />
+
+            <div class="favorite__data">
+              <h2 class="favorite__title">夏奇索</h2>
+              <span class="favorite__subtitle">日曬 衣索比亞 古吉 日曬 淺焙 野草莓、水蜜桃、櫻桃、麝香葡萄</span>
+              <h3 class="favorite__price">$500</h3>
+            </div>
+
+            <button class="favorite__button button modal-bread-btn">
+              <i class="ri-add-line"></i>
+            </button>
+          </article>
+
+          <article class="favorite__card" data-bread-key="rye">
+            <img
+              src="assets/img/popular-2.png"
+              alt="favorite image"
+              class="favorite__img" />
+
+            <div class="favorite__data">
+              <h2 class="favorite__title">夏裴朵莊園</h2>
+              <span class="favorite__subtitle">日曬 巴西 喜拉朵 淺焙 蜂蜜、紅糖、柳橙、柑橘</span>
+              <h3 class="favorite__price">$450</h3>
+            </div>
+
+            <button class="favorite__button button modal-bread-btn">
+              <i class="ri-add-line"></i>
+            </button>
+          </article>
+
+          <article class="favorite__card" data-bread-key="wheat">
+            <img
+              src="assets/img/popular-3.png"
+              alt="favorite image"
+              class="favorite__img" />
+
+            <div class="favorite__data">
+              <h2 class="favorite__title">綠寶石曼特寧</h2>
+              <span class="favorite__subtitle">濕剝 印尼 蘇門答臘 塔瓦湖 中焙 草本香料、仙草茶、柑橘、青梅</span>
+              <h3 class="favorite__price">$450</h3>
+            </div>
+
+            <button class="favorite__button button modal-bread-btn">
+              <i class="ri-add-line"></i>
+            </button>
+          </article>
+
+          <article class="favorite__card" data-bread-key="multigrain">
+            <img
+              src="assets/img/popular-4.png"
+              alt="favorite image"
+              class="favorite__img" />
+
+            <div class="favorite__data">
+              <h2 class="favorite__title">綺麗谷 SL28</h2>
+              <span class="favorite__subtitle">水洗 肯亞 涅里 單一品種SL28 淺焙 櫻桃、青蘋果、柑橘、焦糖、蜂蜜</span>
+              <h3 class="favorite__price">$450</h3>
+            </div>
+
+            <button class="favorite__button button modal-bread-btn">
+              <i class="ri-add-line"></i>
+            </button>
+          </article>
+
+          <article class="favorite__card" data-bread-key="sourdough">
+            <img
+              src="assets/img/popular-5.png"
+              alt="favorite image"
+              class="favorite__img" />
+
+            <div class="favorite__data">
+              <h2 class="favorite__title">花神</h2>
+              <span class="favorite__subtitle">水洗 瓜地馬拉 安提瓜火山 中焙 柑橘、花香、奶油、核果、焦糖</span>
+              <h3 class="favorite__price">$400</h3>
+            </div>
+
+            <button class="favorite__button button modal-bread-btn">
+              <i class="ri-add-line"></i>
+            </button>
+          </article>
+
+          <article class="favorite__card" data-bread-key="classic">
+            <img
+              src="assets/img/popular-6.png"
+              alt="favorite image"
+              class="favorite__img" />
+
+            <div class="favorite__data">
+              <h2 class="favorite__title">百香圓舞曲</h2>
+              <span class="favorite__subtitle">水果浸漬日曬</span>
+              <h3 class="favorite__price">$750</h3>
+            </div>
+
+            <button class="favorite__button button modal-bread-btn">
+              <i class="ri-add-line"></i>
+            </button>
+          </article>
+        </div>
+      </section>
+
+      <!--==================== VISIT ====================-->
+      <section class="visit section" id="visit">
+        <div class="visit__container">
+          <img
+            src="assets/img/3007_1.jpg"
+            alt="visit image"
+            class="visit__bg" />
+          <div class="visit__shadow"></div>
+
+          <div class="visit__content container grid">
+            <div class="visit__data">
+              <h2 class="section__title">歡迎來店</h2>
+              <p class="visit__description">
+                來這裡探索您最愛的風味和靈感。 期待您的光臨。
+              </p>
+              <a
+                href="https://maps.app.goo.gl/qrn5h4zk7tBazCwU8"
+                target="_blank"
+                class="button"
+                >查看位置
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!--==================== FOOTER ====================-->
+    <footer class="footer">
+      <div class="footer__container container grid">
+        <div>
+          <a href="#" class="footer__logo">咖啡小劇場 </a>
+          <p class="footer__description">
+            優質的咖啡豆 <br />
+            最佳烘焙風味
+          </p>
+        </div>
+
+        <div class="footer__content grid">
+          <div>
+            <h3 class="footer__title">地址</h3>
+
+            <ul class="footer__list">
+              <li>
+                <address class="footer__info">
+                  台北市內湖區 <br />
+                  文德路22巷9弄66號一樓
+                </address>
+              </li>
+
+              <li>
+                <address class="footer__info">1130 - 1930</address>
+              </li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="footer__title">聯絡我們</h3>
+
+            <ul class="footer__list">
+              <li>
+                <address class="footer__info">contact@cafe-theatre.com</address>
+              </li>
+
+              <li>
+                <address class="footer__info">02-8751 8961</address>
+              </li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="footer__title">追蹤我們</h3>
+
+            <div class="footer__social">
+              <a href="https://www.facebook.com/" target="_blank">
+                <i class="ri-facebook-circle-fill"></i>
+              </a>
+
+              <a href="https://www.instagram.com/" target="_blank">
+                <i class="ri-instagram-fill"></i>
+              </a>
+
+              <a href="https://twitter.com/" target="_blank">
+                <i class="ri-twitter-x-fill"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <img
+          src="assets/img/coffeebean.png"
+          alt="footer image"
+          class="footer__img-1" />
+        <img
+          src="assets/img/coffeebean.png"
+          alt="footer image"
+          class="footer__img-2" />
+      </div>
+
+      <span class="footer__copy">
+        &#169; Cafe Theatre |  咖啡小劇場 
+      </span>
+    </footer>
+
+    <!--========== SCROLL UP ==========-->
+    <a href="#" class="scrollup" id="scroll-up">
+      <i class="ri-arrow-up-line"></i>
+    </a>
+
+    <!--==================== MODAL (新增) ====================-->
+    <div class="modal" id="info-modal">
+      <div class="modal__overlay" id="modal-overlay"></div>
+      <div class="modal__content">
+        <button class="modal__close" id="modal-close">
+          <i class="ri-close-line"></i>
+        </button>
+        <img src="" alt="" class="modal__img" id="modal-img" />
+        <h2 class="modal__title" id="modal-title">咖啡名稱</h2>
+        <p class="modal__text" id="modal-text">
+          這裡會顯示詳細介紹。
+        </p>
+      </div>
+    </div>
+
+    <!--=============== SCROLLREVEAL ===============-->
+    <script src="assets/js/scrollreveal.min.js"></script>
+
+    <!--=============== MAIN JS ===============-->
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>
